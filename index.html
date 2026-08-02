@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة حضور حفل خطوبة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&family=Amiri:ital@1&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #fcf8f5;
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffff;
+            max-width: 450px;
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            overflow: hidden;
+            text-align: center;
+            border: 1px solid #f0e6df;
+        }
+        .hero-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+        .content {
+            padding: 30px 20px;
+        }
+        .title {
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            color: #b5835a;
+            margin-bottom: 10px;
+        }
+        .names {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #2c2c2c;
+            margin-bottom: 15px;
+        }
+        .details {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: #666;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 12px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        .btn-location {
+            background-color: #b5835a;
+            color: #fff;
+        }
+        .btn-location:hover {
+            background-color: #9c6e46;
+        }
+        .btn-rsvp {
+            background-color: #f3ece7;
+            color: #b5835a;
+            border: 1px solid #b5835a;
+        }
+        .btn-rsvp:hover {
+            background-color: #e8dcd3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- غيري رابط الصورة هنا -->
+        <img class="hero-img" src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800" alt="Engagement Image">
+        
+        <div class="content">
+            <div class="title">يسعدنا دعوتكم لحضور حفل خطوبة</div>
+            
+            <!-- اكتبي الأسماء هنا -->
+            <div class="names">أحمد & مريم</div>
+            
+            <!-- تعديل الميعاد والمكان -->
+            <div class="details">
+                📅 **اليوم:** الجمعة، 15 أكتوبر<br>
+                ⏰ **الساعة:** 7:00 مساءً<br>
+                📍 **المكان:** قاعة الأعياد - القاهرة
+            </div>
+
+            <!-- رابط الموقع على الخريطة -->
+            <a href="https://maps.google.com" target="_blank" class="btn btn-location">📍 موقع الحفل على الخريطة</a>
+            
+            <!-- رابط فورم تأكيد الحضور (Google Form) -->
+            <a href="https://forms.google.com" target="_blank" class="btn btn-rsvp">✉️ تأكيد الحضور (RSVP)</a>
+        </div>
+    </div>
+
+</body>
+</html>
